@@ -1,12 +1,8 @@
-[
-  "https://x.com/kamen355037/status/2138079022764482864",
-  "https://x.com/kamen355037/status/2138079561136959930",
-  "https://x.com/kamen355037/status/2138079859372888190",
-  "https://x.com/kamen355037/status/2138080082312954341"
-]
-
-
-
-
-
-
+{
+  "posts": [
+    "https://x.com/kamen355037/status/2138079022764482864",
+    "https://x.com/kamen355037/status/2138079561136959930",
+    "https://x.com/kamen355037/status/2138079859372888190",
+    "https://x.com/kamen355037/status/2138080082312954341"
+  ]
+}
